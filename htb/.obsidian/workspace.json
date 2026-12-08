@@ -11,10 +11,14 @@
             "id": "82472f858c49c765",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "academy/WINDOWS/lateral movement/Pass the Certificate .md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Pass the Certificate"
             }
           }
         ]
@@ -90,7 +94,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "8faf3742ae6b5127",
@@ -231,12 +236,13 @@
   },
   "active": "82472f858c49c765",
   "lastOpenFiles": [
+    "academy/WINDOWS/lateral movement/Pass the Certificate .md",
+    "academy/WINDOWS/lateral movement/lateral movement.md",
     "academy/WINDOWS/lateral movement/PtT from linux .md",
     "academy/WINDOWS/lateral movement/Pass the key OverPass the Hash .md",
     "academy/CPTS/File tranfer methods/Windows techniques .md",
     "academy/WINDOWS/hash dumping/SAM, SECURITY and SYSTEM .md",
     "Tags",
-    "academy/WINDOWS/lateral movement/lateral movement.md",
     "labs/sherlocks/easy/TASKFORCE.md",
     "labs/sherlocks/easy",
     "labs/sherlocks",
