@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "2a5f2f8e9272604b",
+        "id": "fe0b4f1905afcabd",
         "type": "tabs",
         "children": [
           {
-            "id": "82472f858c49c765",
+            "id": "230fbc7f7ba2a12f",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -94,8 +94,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "8faf3742ae6b5127",
@@ -235,10 +234,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "82472f858c49c765",
+  "active": "230fbc7f7ba2a12f",
   "lastOpenFiles": [
-    "file:/home/clumzzy/SecLists/README.md",
     "academy/WINDOWS/lateral movement/Pass the Certificate .md",
+    "file:/home/clumzzy/SecLists/README.md",
     "academy/WINDOWS/lateral movement/lateral movement.md",
     "academy/WINDOWS/lateral movement/PtT from linux .md",
     "academy/WINDOWS/lateral movement/Pass the key OverPass the Hash .md",
