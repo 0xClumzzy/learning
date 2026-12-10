@@ -16,3 +16,5 @@ So, PtC refers to the technique of using `X.509` certificates to successfully ob
 
 #### ADCS NTLM Relay Attack (ESC8)
 [[https://specterops.io/wp-content/uploads/sites/3/2022/06/Certified_Pre-Owned.pdf]]
+
+an NTLM relay attack targeting an ADCS HTTP endpoint
