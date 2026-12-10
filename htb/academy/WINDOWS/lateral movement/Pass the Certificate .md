@@ -14,3 +14,5 @@ So, PtC refers to the technique of using `X.509` certificates to successfully ob
 - Shadow credential attacks
 [[https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-adts/f70afbcc-780e-4d91-850c-cfadce5bb15c]]
 
+#### ADCS NTLM Relay Attack (ESC8)
+[[https://specterops.io/wp-content/uploads/sites/3/2022/06/Certified_Pre-Owned.pdf]]
