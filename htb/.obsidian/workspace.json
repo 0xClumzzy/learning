@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "academy/WINDOWS/lateral movement/Pass the Certificate .md",
+                "file": "academy/CPTS/File tranfer methods/shells and payloads/SHELLS.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Pass the Certificate"
+              "title": "SHELLS"
             }
           }
         ]
@@ -80,7 +80,7 @@
             }
           },
           {
-            "id": "bc1ad085cc05845e",
+            "id": "b867a4186ab1a636",
             "type": "leaf",
             "state": {
               "type": "mk-path-view",
